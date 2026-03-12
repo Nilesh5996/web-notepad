@@ -1,0 +1,5 @@
+{
+  "name": "Web Notepad",
+  "description": "A lightweight, responsive web-based notepad application to create, edit, save, and manage text files.",
+  "requestFramePermissions": []
+}
